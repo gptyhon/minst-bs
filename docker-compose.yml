@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  mnist-api:
+    build: .
+    container_name: mnist-classifier
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./model:/app/model
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    networks:
+      - mnist-network
+
+networks:
+  mnist-network:
+    driver: bridge

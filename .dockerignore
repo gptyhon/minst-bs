@@ -1,0 +1,43 @@
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 数据和模型（训练时挂载卷）
+data/
+*.pth
+*.pt
+
+# 测试和日志
+.pytest_cache/
+*.log
+.coverage
+htmlcov/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# 文档
+*.md
+docs/
+
+# 测试文件
+tests/
+test_*.py
+*_test.py
